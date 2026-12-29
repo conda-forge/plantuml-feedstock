@@ -17,7 +17,7 @@ source:
   sha256: be2f2096ec2e8200bc4f18930de74448aa7f36932aceb12875381ce29ffdfeb4
 
 build:
-  number: 0
+  number: 1
   script:
     file: build-plantuml
 
